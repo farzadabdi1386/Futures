@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Futures Capital Master</string>
+    <string name="title_activity_main">Futures Capital Master</string>
+    <string name="package_name">com.futures.capitalmaster</string>
+    <string name="custom_url_scheme">com.futures.capitalmaster</string>
+</resources>

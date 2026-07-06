@@ -1,0 +1,14 @@
+{
+	"appId": "com.futures.capitalmaster",
+	"appName": "Futures Capital Master",
+	"webDir": "dist",
+	"bundledWebRuntime": false,
+	"server": {
+		"androidScheme": "https",
+		"allowNavigation": [
+			"https://ais-dev-ihkccyetaisoikgle7i4d7-408675064979.europe-west1.run.app",
+			"https://ais-pre-ihkccyetaisoikgle7i4d7-408675064979.europe-west1.run.app",
+			"*.run.app"
+		]
+	}
+}

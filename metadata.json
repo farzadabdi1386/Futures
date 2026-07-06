@@ -1,0 +1,8 @@
+{
+  "name": "Futures Capital Master 3",
+  "description": "A modular, widget-based futures trading position sizing and risk management engine with Persian language signal parser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
